@@ -1,6 +1,6 @@
 **Private:** Do not share this page link or the RSS feed URL outside the Harris producer team.
 
-# FedBuzz Producer Brief — 2026-11-23
+# FedBuzz Producer Brief — 2026-11-30
 
 **8 topics** (2 film-first · 6 also consider) + **6 Fed Department Focus** + **5 evergreen** — each block opens with the walkaround line. Skim the list; expand only what you might film.
 
@@ -8,19 +8,19 @@
 
 _Stronger short-form fit — start here._
 
-1. [Could December's funding bill end the 2027 federal pay freeze?](#topic-1)
-2. [Did feds really leave voluntarily, or were they pushed out?](#topic-2)
+1. [Feds: miss one filing deadline and lose your whistleblower case?](#topic-1)
+2. [Will a shutdown hurt your TSP G Fund balance, fed?](#topic-2)
 
 ## Also consider
 
 _Softer fit — worth a look if the list above is thin or these match your lane._
 
-3. [USPS drivers: can a supervisor really make you sign for your keys?](#topic-3)
-4. [Is OPM's reclassification push about to reach your federal position?](#topic-4)
-5. [Feds: can you get in trouble for gaming while teleworking?](#topic-5)
-6. [Did last year's GSA cuts backfire on federal employees?](#topic-6)
-7. [Postal carriers: who's now steering your federal contract arbitration?](#topic-7)
-8. [Feds: if there's a RIF, would your performance rating decide it?](#topic-8)
+3. [Postal workers: could 'drastic' post office cuts hit your job?](#topic-3)
+4. [Did DOE's $235 million resignation program just change things for feds?](#topic-4)
+5. [Is OPM's reclassification push coming for your federal position?](#topic-5)
+6. [CDC is scrambling to lift morale. Should feds read between the lines?](#topic-6)
+7. [Federal job gone? Congress may want you on staff.](#topic-7)
+8. [USPS employee: should you drop FEHB for your spouse's plan?](#topic-8)
 
 ## Fed Department Focus
 
@@ -45,65 +45,68 @@ _Short money / retirement seeds. Film one if you want a different lane from this
 
 ---
 
-### 1. Could December's funding bill end the 2027 federal pay freeze?
+### 1. Feds: miss one filing deadline and lose your whistleblower case?
 
-**Consider filming if:** Pay is a direct livelihood issue for federal employees, and a proposed 2027 freeze colliding with a December funding deadline gives a clear…
+**Consider filming if:** A federal whistleblower lost her retaliation appeal over a missed filing deadline, which carries real job-protection stakes for any fed who…
 
-_pass · news · career_security · 0d ago_
+_pass · news · retirement · 0d ago_
 
-[Read source](https://www.fedsmith.com/2026/11/23/december-funding-bill-2027-pay-freeze/)
+[Read source](https://www.fedsmith.com/2026/11/30/whistleblower-retaliation-never-heard/)
 
 **Other opens:**
-- *Stakes / FOMO:* Is your 2027 federal paycheck riding on December's funding bill?
-- *Deadline:* Congress hits a December deadline. Federal pay raise hangs in the balance.
-- *Myth-bust:* Federal pay freeze proposed, but is it actually locked in?
+- *Stakes / FOMO:* Federal employee lost her retaliation appeal, just for filing late.
+- *Deadline:* Feds: 24 days late cost one whistleblower her entire case.
+- *Myth-bust:* Think a strong retaliation claim beats a late filing? Feds, no.
 
-**Question answered:** Could the December funding bill override the proposed 2027 federal pay freeze?
+**Question answered:** Can a federal whistleblower lose a retaliation claim purely by missing a filing deadline?
 
-**Caution:** Verify the December deadline and 3.8% figure; present the freeze as proposed, not final, and avoid predicting what Congress will do.
+**Caution:** Verify the ruling's date and the specific deadline before filming; don't generalize to every agency or appeal route.
+
+**Audience-language opens (try these):**
+- What FERS retirement benefits are you actually counting on?
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [Will the December Funding Bill Override the 2027 Pay Freeze?](https://www.fedsmith.com/2026/11/23/december-funding-bill-2027-pay-freeze/)
+**Source headline:** [Federal Whistleblower’s Retaliation Claim Never Heard After Missed Deadline](https://www.fedsmith.com/2026/11/30/whistleblower-retaliation-never-heard/)
 
 **Outlet:** FedSmith
 
-**Full eval:** Pay is a direct livelihood issue for federal employees, and a proposed 2027 freeze colliding with a December funding deadline gives a clear 'am I affected?' angle. Possibly good for a short news reaction if the funding-bill and pay-raise details check out; consider keeping it to what is known and not predicting the outcome.
+**Full eval:** A federal whistleblower lost her retaliation appeal over a missed filing deadline, which carries real job-protection stakes for any fed who might need to file one. This is possibly a good walk-and-talk: one clear takeaway about deadlines, though you'd want to confirm the court ruling's details before filming.
 
-**Snippet:** Congress faces a December shutdown deadline as unions seek a 3.8% federal pay raise despite Trump's proposed 2027 pay freeze.
+**Snippet:** A federal employee lost her whistleblower retaliation appeal by filing 24 days late. A court ruling offers important lessons for federal workers on deadlines.
 
 </details>
 
 ---
 
-### 2. Did feds really leave voluntarily, or were they pushed out?
+### 2. Will a shutdown hurt your TSP G Fund balance, fed?
 
-**Consider filming if:** Federal viewers weighing their own job security have direct stakes in a dispute over whether 2025 separations were truly voluntary.
+**Consider filming if:** Federal employees with TSP money in the G Fund get a direct answer to a real shutdown worry: the balance is safe, but delayed contributions…
 
-_pass · news · career_security · 20d ago_
+_pass · news · career_security · 1d ago_
 
-[Read source](https://www.govexec.com/workforce/2026/11/exit-survey-former-feds-civil-service-politicization-trump/417000/)
+[Read source](https://www.fedsmith.com/2026/11/30/shutdown-g-fund-balance-lost-earnings/)
 
 **Other opens:**
-- *Stakes / FOMO:* Federal employees who quit in 2025 say they felt forced out.
-- *Deadline:* Thinking about leaving federal service? Read this exit survey first.
-- *Myth-bust:* OPM says feds left voluntarily. Researchers say many felt pushed.
+- *Stakes / FOMO:* Your TSP G Fund is safe in a shutdown. Your earnings might not be.
+- *Deadline:* December shutdown looming? Feds, here's what happens to your TSP contributions.
+- *Myth-bust:* Feds, a shutdown can't touch your G Fund balance. But it can cost you.
 
-**Question answered:** Were 2025 federal workforce separations voluntary, or did employees feel forced out?
+**Question answered:** Does a shutdown threaten federal employees' G Fund balances or just their TSP earnings?
 
-**Caution:** Attribute claims to OPM and the researchers; don't assert motives or outcomes beyond what the snippet supports.
+**Caution:** Confirm the December shutdown timing and keep to the snippet's claim about delayed contributions; don't speculate on amounts or exact earnings lost.
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [‘Exit survey’ of former feds finds fears of civil service politicization under Trump](https://www.govexec.com/workforce/2026/11/exit-survey-former-feds-civil-service-politicization-trump/417000/)
+**Source headline:** [A Shutdown Won’t Touch Your G Fund Balance, but It Could Cost You Earnings](https://www.fedsmith.com/2026/11/30/shutdown-g-fund-balance-lost-earnings/)
 
-**Outlet:** GovExec Workforce
+**Outlet:** FedSmith
 
-**Full eval:** Federal viewers weighing their own job security have direct stakes in a dispute over whether 2025 separations were truly voluntary. Possibly good for a walk-and-talk reaction if framed around the OPM-versus-researchers disagreement rather than detailed survey findings. Consider confirming the survey's publication date and sample before filming.
+**Full eval:** Federal employees with TSP money in the G Fund get a direct answer to a real shutdown worry: the balance is safe, but delayed contributions could cost earnings. Possibly good for walk-and-talk if framed as a quick reassurance-plus-catch; consider whether the shutdown timing is confirmed before filming.
 
-**Snippet:** While the Office of Personnel Management has argued that most of the 2025 federal workforce separations were voluntary, academic researchers countered that many of the departing civil servants reported they felt forced into resigning.
+**Snippet:** A December government shutdown would not threaten existing G Fund investments, but federal employees could lose earnings on delayed contributions.
 
 </details>
 
@@ -111,22 +114,22 @@ _pass · news · career_security · 20d ago_
 
 ## Also consider — detail
 
-### 3. USPS drivers: can a supervisor really make you sign for your keys?
+### 3. Postal workers: could 'drastic' post office cuts hit your job?
 
-**Consider filming if:** Postal drivers are federal employees, and a key-signing requirement touches daily working conditions and how scanner data can be used.
+**Consider filming if:** Postal workers are federal employees, and a warning about 'drastic' post office cuts plus possible default on retirement payments touches j…
 
-_review · news · federal_workforce · 0d ago_
+_review · news · federal_workforce · 6d ago_
 
-[Read source](https://apwu.org/news/why-am-i-being-required-to-sign-for-my-keys/)
+[Read source](https://www.fedweek.com/federal-managers-daily-report/steiner-defaulting-on-retirement-payments-short-term-fix-drastic-cuts-to-post-offices-on-the-table/)
 
 **Other opens:**
-- *Stakes / FOMO:* USPS drivers: could scanner data from your route be used against you?
-- *Deadline:* Postal drivers, did you check what the PVS settlements say this week?
-- *Myth-bust:* Postal workers: supervisors can't do everything in dispatch. Here's what the PVS settlements limit.
+- *Stakes / FOMO:* USPS says 'drastic' cuts may be coming. Is your post office safe?
+- *Deadline:* Congress hasn't acted yet. What happens to USPS employees if it doesn't?
+- *Myth-bust:* Postal retirement defaults are a short-term fix, not a solution.
 
-**Question answered:** What do the PVS settlements allow when postal drivers are told to sign for truck keys?
+**Question answered:** What could USPS cuts and retirement payment defaults mean for postal employees?
 
-**Caution:** Snippet gives no settlement specifics or dates; confirm terms and timing in the full APWU post before claiming rules.
+**Caution:** Confirm article date and exact claims before filming; the snippet is truncated, so avoid stating specifics (office counts, timelines) it doesn't support.
 
 **Audience-language opens (try these):**
 - USPS retirement benefits — what postal workers need to verify
@@ -134,34 +137,66 @@ _review · news · federal_workforce · 0d ago_
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [‘Why Am I Being Required to Sign for My Keys?’](https://apwu.org/news/why-am-i-being-required-to-sign-for-my-keys/)
+**Source headline:** [Steiner: Defaulting on Retirement Payments Short Term Fix; “Drastic” Cuts to Post Offices on the Table](https://www.fedweek.com/federal-managers-daily-report/steiner-defaulting-on-retirement-payments-short-term-fix-drastic-cuts-to-post-offices-on-the-table/)
 
-**Outlet:** APWU news
+**Outlet:** FedWeek
 
-**Full eval:** Postal drivers are federal employees, and a key-signing requirement touches daily working conditions and how scanner data can be used. It's possibly good for a short reaction, but the snippet only points to what the PVS settlements allow without stating specifics, so consider whether there's enough confirmed detail to avoid overclaiming.
+**Full eval:** Postal workers are federal employees, and a warning about 'drastic' post office cuts plus possible default on retirement payments touches job security and the retirement system directly. Possibly good for a short walk-and-talk reaction, but the snippet is thin and the policy backdrop (retirement prefunding, Congress's role) could take more than 45 seconds to explain, so consider whether it holds up without verifying the date and specifics.
 
-**Snippet:** Postal drivers can learn what the PVS settlements allow regarding signing for truck keys. Supervisors' dispatch duties are limited, and scanner data has protections. The post ‘Why Am I Being Required to Sign for My Keys?’ appeared first on American Postal Workers Union .
+**Snippet:** The USPS may need to make “drastic changes in the number of Post Offices” if Congress does not act to ...More The article Steiner: Defaulting on Retirement Payments Short Term Fix; “Drastic” Cuts to Post Offices on the Table was first published on FEDweek .
 
 </details>
 
 ---
 
-### 4. Is OPM's reclassification push about to reach your federal position?
+### 4. Did DOE's $235 million resignation program just change things for feds?
 
-**Consider filming if:** A federal employee whose position could be reclassified or requalified has real career stakes, but the snippet only says OPM issued three m…
+**Consider filming if:** A $235 million price tag on DOE's deferred resignation program may prompt DOE and other federal employees to wonder who bears the cost and …
 
-_review · news · career_security · 0d ago_
+_review · news · retirement · 0d ago_
+
+[Read source](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXljbUpPQTZoMWs1R1BSblZNMW5WQTB4M0EtNG9EOWtOVG1qYWNTekgwV0ctNjdLTzNVaGVTR29kWnN6eWZ5WFZWT1R6M3ljcS1TZ2ZucGExQTctelZnYTNlRDJ3b3hUVmt6S01NYmZRSk9xZXU1X0g1aFJwOEpuR2pMcF9fQlZKZm9iVWtSb2dpNm1GX3c?oc=5)
+
+**Other opens:**
+- *Stakes / FOMO:* Federal job cuts are costing millions. Is your agency next?
+- *Deadline:* Feds: DOE's resignation program is closed. What's the next offer?
+- *Myth-bust:* Federal buyouts aren't free. DOE's program cost $235 million.
+
+**Question answered:** What does DOE's $235 million deferred resignation price tag mean for federal employees?
+
+**Caution:** Verify the figure and date against primary reporting (not Wisevoter) and don't speculate beyond the snippet about other agencies or future programs.
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [DOE Deferred Resignation Program Cost $235 Million](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXljbUpPQTZoMWs1R1BSblZNMW5WQTB4M0EtNG9EOWtOVG1qYWNTekgwV0ctNjdLTzNVaGVTR29kWnN6eWZ5WFZWT1R6M3ljcS1TZ2ZucGExQTctelZnYTNlRDJ3b3hUVmt6S01NYmZRSk9xZXU1X0g1aFJwOEpuR2pMcF9fQlZKZm9iVWtSb2dpNm1GX3c?oc=5)
+
+**Outlet:** Google News · VERA buyout
+
+**Full eval:** A $235 million price tag on DOE's deferred resignation program may prompt DOE and other federal employees to wonder who bears the cost and whether similar programs could return. The snippet comes from an aggregator (Wisevoter) and gives no detail on affected employees or next steps, so personal stakes are thin. Possibly workable as a short news reaction if the original reporting and date check out; otherwise consider whether it holds up beyond a cost-figure headline.
+
+**Snippet:** DOE Deferred Resignation Program Cost $235 Million Wisevoter
+
+</details>
+
+---
+
+### 5. Is OPM's reclassification push coming for your federal position?
+
+**Consider filming if:** A federal employee reading this has a real question: could OPM's reclassification and requalification effort change my position or grade?
+
+_review · news · career_security · 7d ago_
 
 [Read source](https://www.fedweek.com/federal-managers-daily-report/next-steps-announced-on-position-reclassification-initiative/)
 
 **Other opens:**
-- *Stakes / FOMO:* Could OPM's reclassification memos change your federal job?
-- *Deadline:* OPM just issued next steps on reclassification. Feds, what's the timeline?
-- *Myth-bust:* Reclassification isn't automatically bad news for feds. Here's what OPM actually said.
+- *Stakes / FOMO:* Could OPM reclassify your federal job? Three new memos just dropped.
+- *Deadline:* OPM just set next steps for reclassification. Feds, are you ready?
+- *Myth-bust:* OPM's new memos aren't a layoff notice. Here's what they actually cover.
 
 **Question answered:** What do OPM's new reclassification and requalification memos mean for federal employees?
 
-**Caution:** Snippet is truncated. Read all three OPM memos and confirm the publication date before claiming who is affected or when.
+**Caution:** Snippet gives no memo details, dates, or affected groups. Confirm specifics in the FEDweek article and OPM memos before filming; don't speculate on impact.
 
 <details>
 <summary>Original headline & context</summary>
@@ -170,7 +205,7 @@ _review · news · career_security · 0d ago_
 
 **Outlet:** FedWeek
 
-**Full eval:** A federal employee whose position could be reclassified or requalified has real career stakes, but the snippet only says OPM issued three memos and gives no specifics on who is affected or what changes. Possibly workable as a short reaction if the memos name concrete steps or dates; consider whether it collapses into procedural memo coverage without personal stakes.
+**Full eval:** A federal employee reading this has a real question: could OPM's reclassification and requalification effort change my position or grade? The stakes are genuine, but the snippet only says OPM issued three memos, with no detail on who is affected or what changes. Consider whether this can work as a short reaction before the memo specifics are confirmed; otherwise it risks being procedural-memo coverage without a personal-stakes angle.
 
 **Snippet:** OPM has issued a trio of memos on the next steps of its Reclassification and Requalification initiative, its “effort to ...More The article Next Steps Announced on Position Reclassification Initiative was first published on FEDweek .
 
@@ -178,86 +213,89 @@ _review · news · career_security · 0d ago_
 
 ---
 
-### 5. Feds: can you get in trouble for gaming while teleworking?
+### 6. CDC is scrambling to lift morale. Should feds read between the lines?
 
-**Consider filming if:** The only support is a Straits Times headline snippet, so the actual warning (who issued it, what it says, any consequences) can't be confir…
+**Consider filming if:** The only stake for most federal viewers is indirect: a CDC morale push after a public-health setback hints at workforce strain, but the sni…
 
-_review · news · career_security · 5d ago_
+_review · news · career_security · 6d ago_
 
-[Read source](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGlKMDFzR0VYWGx4WDRGRndiZnp2UG1Ya01uYnNXb095UG1fN1ZJcEk5M2s0ZXg1Z0hpd2xXU1hPMjdFaHBsdmhBNUI0OGlzRm1XWjMyLVUyQXphN3lTUW1GdjZJeEk2YlhxbjRBeWh0bEZHOG9pT0NFcEpiQ0VQWlB0ZHlkM01YQjRVX1czNURDaHY3Tm5xSjhNYjRrVXloOTFBQlJsNmxOTmV2S2FSSnVOOEI?oc=5)
+[Read source](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRm1QTUUxWHpIYmwwTlEtYnBfeDZOdkZzY0FiMGp2bHRNVTlPNC1DZjc1ZDh5cGllX0pUY25wSFlfU1MwTUhpTlNvOHl6SkZUemEtZV91U1hZTHdLQlFLSHFjWF9TMTJiTU82dE1PdkwyNDVKWHd4Nm1pbG9wcGxlRU80QkRRak9PUGxhQWQwSG9wbkl2WFNFeWplaGYyYVUydzFzOVNQQkFMSE8xdFh4LWd3YmRtYUdhQm9DM0RCdXZlUXZC?oc=5)
 
 **Other opens:**
-- *Stakes / FOMO:* Federal employees: could skipping work for GTA 6 cost you your job?
-- *Deadline:* Feds teleworking on GTA 6 launch day: here's the warning.
-- *Myth-bust:* Think nobody notices a federal telework day spent gaming?
+- *Stakes / FOMO:* Why is CDC suddenly worried about federal employee morale?
+- *Deadline:* Feds at CDC: what's changing now that measles status is gone?
+- *Myth-bust:* Federal morale programs aren't just perks. Here's what CDC's signals.
 
-**Question answered:** What did the warning to federal teleworkers about GTA 6 actually say?
+**Question answered:** What does CDC's morale push say about workforce pressure for federal employees?
 
-**Caution:** Snippet is headline-only; read the full article and confirm who issued the warning and the date before filming any claims.
+**Caution:** Snippet lacks workforce details; verify article date and specifics before filming, and avoid implying layoffs or reorganizations the source doesn't state.
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [US federal workers warned not to telework for GTA 6](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGlKMDFzR0VYWGx4WDRGRndiZnp2UG1Ya01uYnNXb095UG1fN1ZJcEk5M2s0ZXg1Z0hpd2xXU1hPMjdFaHBsdmhBNUI0OGlzRm1XWjMyLVUyQXphN3lTUW1GdjZJeEk2YlhxbjRBeWh0bEZHOG9pT0NFcEpiQ0VQWlB0ZHlkM01YQjRVX1czNURDaHY3Tm5xSjhNYjRrVXloOTFBQlJsNmxOTmV2S2FSSnVOOEI?oc=5)
+**Source headline:** [CDC looks to bolster employee morale after U.S. loses measles elimination status](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRm1QTUUxWHpIYmwwTlEtYnBfeDZOdkZzY0FiMGp2bHRNVTlPNC1DZjc1ZDh5cGllX0pUY25wSFlfU1MwTUhpTlNvOHl6SkZUemEtZV91U1hZTHdLQlFLSHFjWF9TMTJiTU82dE1PdkwyNDVKWHd4Nm1pbG9wcGxlRU80QkRRak9PUGxhQWQwSG9wbkl2WFNFeWplaGYyYVUydzFzOVNQQkFMSE8xdFh4LWd3YmRtYUdhQm9DM0RCdXZlUXZC?oc=5)
 
 **Outlet:** Google News · stay vs leave / RTO morale
 
-**Full eval:** The only support is a Straits Times headline snippet, so the actual warning (who issued it, what it says, any consequences) can't be confirmed from the source. If it holds up, feds get a relatable 'am I affected?' angle on telework conduct and discipline. Possibly good for a light news reaction, but consider whether it could work as a 30-45 second video without the original article's details.
+**Full eval:** The only stake for most federal viewers is indirect: a CDC morale push after a public-health setback hints at workforce strain, but the snippet gives no details on layoffs, reorganization, or rule changes. Possibly workable as a short news reaction if the full GovExec piece has concrete workforce specifics; consider whether it holds up without them, since it could be too agency-specific for a broad federal audience.
 
-**Snippet:** US federal workers warned not to telework for GTA 6 The Straits Times
+**Snippet:** CDC looks to bolster employee morale after U.S. loses measles elimination status GovExec.com
 
 </details>
 
 ---
 
-### 6. Did last year's GSA cuts backfire on federal employees?
+### 7. Federal job gone? Congress may want you on staff.
 
-**Consider filming if:** The snippet points to an IG-style list of GSA management challenges tied to last year's reorganization and staff cuts, which could matter t…
+**Consider filming if:** Most relevant to former feds or those weighing a move out of an agency, since congressional staff jobs are an alternative career path.
 
-_review · news · retirement · 3d ago_
+_review · news · retirement · 0d ago_
 
-[Read source](https://www.fedweek.com/federal-managers-daily-report/unintended-consequences-of-reorganization-staff-cuts-listed-among-top-challenges-for-gsa/)
+[Read source](https://www.govexec.com/workforce/2026/11/former-federal-employees-urged-apply-thousands-congressional-staff-jobs/417462/)
 
 **Other opens:**
-- *Stakes / FOMO:* Federal staff cuts at GSA are now being flagged as a problem.
-- *Deadline:* Last year's GSA reorganization is already causing trouble for feds.
-- *Myth-bust:* Think federal staff cuts always save money? GSA's own challenges say otherwise.
+- *Stakes / FOMO:* Laid-off fed? Congress is hiring thousands of staffers.
+- *Deadline:* Former feds: congressional staff jobs are open. Check the deadline.
+- *Myth-bust:* Think your federal experience won't transfer? Congress says otherwise.
 
-**Question answered:** What unintended consequences did GSA's reorganization and staff cuts create for the federal workforce?
+**Question answered:** Are congressional staff jobs a real option for former federal employees?
 
-**Caution:** Snippet is truncated; confirm the report's date, author, and exact findings before filming, and avoid implying cuts at other agencies.
+**Caution:** Snippet doesn't confirm hiring numbers, deadlines, or FERS/benefits treatment. Verify the source and date before filming; don't imply retirement credit.
+
+**Audience-language opens (try these):**
+- What FERS retirement benefits are you actually counting on?
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [‘Unintended Consequences’ of Reorganization, Staff Cuts Listed among Top Challenges for GSA](https://www.fedweek.com/federal-managers-daily-report/unintended-consequences-of-reorganization-staff-cuts-listed-among-top-challenges-for-gsa/)
+**Source headline:** [Former federal employees urged to apply for thousands of congressional staff jobs](https://www.govexec.com/workforce/2026/11/former-federal-employees-urged-apply-thousands-congressional-staff-jobs/417462/)
 
-**Outlet:** FedWeek
+**Outlet:** GovExec Workforce
 
-**Full eval:** The snippet points to an IG-style list of GSA management challenges tied to last year's reorganization and staff cuts, which could matter to feds worried about workforce stability and agency capacity. Consider whether this could work as a short reaction: the snippet is thin, the stakes are agency-level rather than personal, and there is no clear 'am I affected?' angle, so it may need more source detail before filming.
+**Full eval:** Most relevant to former feds or those weighing a move out of an agency, since congressional staff jobs are an alternative career path. The snippet doesn't say how this affects FERS service credit, retirement eligibility, or whether current feds can apply, so personal stakes are thin as written. Possibly workable as a short news reaction if there's a concrete application deadline or benefits angle to confirm.
 
-**Snippet:** The impact of GSA’s reorganization and staff cuts last year, and several long-running issues—including safety and security protections for federal ...More The article ‘Unintended Consequences’ of Reorganization, Staff Cuts Listed among Top Challenges for GSA was first published on FEDweek .
+**Snippet:** Lawmakers and legislative branch experts contend that insights from ex-agency staffers can improve government oversight as well as the implementation of federal programs.
 
 </details>
 
 ---
 
-### 7. Postal carriers: who's now steering your federal contract arbitration?
+### 8. USPS employee: should you drop FEHB for your spouse's plan?
 
-**Consider filming if:** Postal workers are federal employees, and contract arbitration plus 'historic cuts' touches pay, staffing, and job security for letter carr…
+**Consider filming if:** Postal workers on FEHB weighing a switch to a spouse's coverage face a real money decision, and open season timing could add urgency, but t…
 
-_review · news · federal_workforce · 20d ago_
+_review · news · federal_workforce · 14d ago_
 
-[Read source](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FdGxtaXdMSmF1MnE2TXdxVmxiTUhtWWg1RDRXSHBhMG1aM212b3pNZTI1bDU2cE5HcHNEZ2pUeTUzdW9RTjNaWF84bmpVWTBmSGI4SXVPTXVRSlNscHZGN1pOdThlNTF1?oc=5)
+[Read source](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMU9sR0lIVkxxbUMtNEVadUdRZEFGeWlwZFZ2ZUV2Sk1vdjRab20tSjFuQ3BrSFJmdXJ1UGJVZDB2ZmZkVW1CMjB0WlpndVJka0NPRUlKSjlSdUFJalFRSUlpNFlnZHdaazBXVVFQMHEzWjJMWW1QMlVmeGNyZUVXUW5jRQ?oc=5)
 
 **Other opens:**
-- *Stakes / FOMO:* Is your USPS carrier job exposed to these 'historic cuts'?
-- *Deadline:* USPS carriers: arbitration is coming. Do you know what's at stake?
-- *Myth-bust:* New NALC officials won first. Does that change your federal postal contract?
+- *Stakes / FOMO:* Postal worker: could your spouse's plan cost you your FEHB?
+- *Deadline:* USPS open season is coming: keep FEHB or switch to your spouse's plan?
+- *Myth-bust:* Federal employees: is a spouse's plan really cheaper than FEHB?
 
-**Question answered:** What does the new NALC leadership mean for USPS carriers' contract arbitration and job security?
+**Question answered:** Should a USPS employee switch from FEHB to a spouse's coverage?
 
-**Caution:** Source is partisan and the 'historic cuts' claim is unverified; confirm election results and arbitration status with NALC or USPS before filming.
+**Caution:** Snippet confirms no date or rule change; verify timing and FEHB re-enrollment rules before filming, and avoid implying fixed savings.
 
 **Audience-language opens (try these):**
 - USPS retirement benefits — what postal workers need to verify
@@ -265,45 +303,13 @@ _review · news · federal_workforce · 20d ago_
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [NALC election installs new “reform” officials to oversee USPS contract arbitration and historic cuts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FdGxtaXdMSmF1MnE2TXdxVmxiTUhtWWg1RDRXSHBhMG1aM212b3pNZTI1bDU2cE5HcHNEZ2pUeTUzdW9RTjNaWF84bmpVWTBmSGI4SXVPTXVRSlNscHZGN1pOdThlNTF1?oc=5)
+**Source headline:** [Thinking of switching to a spouse’s coverage?](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMU9sR0lIVkxxbUMtNEVadUdRZEFGeWlwZFZ2ZUV2Sk1vdjRab20tSjFuQ3BrSFJmdXJ1UGJVZDB2ZmZkVW1CMjB0WlpndVJka0NPRUlKSjlSdUFJalFRSUlpNFlnZHdaazBXVVFQMHEzWjJMWW1QMlVmeGNyZUVXUW5jRQ?oc=5)
 
-**Outlet:** Google News · union workforce (AFGE NTEU NALC APWU)
+**Outlet:** Google News · Benefeds / union benefits
 
-**Full eval:** Postal workers are federal employees, and contract arbitration plus 'historic cuts' touches pay, staffing, and job security for letter carriers. The source is World Socialist Web Site, a partisan outlet with a loaded 'reform' framing, so the claims need verification against NALC and USPS primary sources before filming. Consider whether this could work as a short reaction; it may be possibly good for walk-and-talk only if you can state a concrete, confirmed stake for carriers in under 45 seconds.
+**Full eval:** Postal workers on FEHB weighing a switch to a spouse's coverage face a real money decision, and open season timing could add urgency, but the snippet is only a headline with no verifiable date, rule change, or specifics. Consider whether this could work as a short reaction; it may only hold up if the source shows a deadline or policy change, and otherwise risks reading as generic benefits advice.
 
-**Snippet:** NALC election installs new “reform” officials to oversee USPS contract arbitration and historic cuts World Socialist Web Site
-
-</details>
-
----
-
-### 8. Feds: if there's a RIF, would your performance rating decide it?
-
-**Consider filming if:** RIF retention rules touch job security directly, and a rule change that weights performance ratings more heavily raises a real 'am I affect…
-
-_review · news · retirement · 5d ago_
-
-[Read source](https://www.fedsmith.com/2026/11/18/rif-how-opm-counts-points/)
-
-**Other opens:**
-- *Stakes / FOMO:* Federal RIF: could one performance rating outweigh your years of service?
-- *Deadline:* OPM's new RIF rules are out. Feds, do you know where you stand?
-- *Myth-bust:* Feds assume seniority protects them in a RIF. Is that still true?
-
-**Question answered:** Under OPM's new RIF rules, how much do performance ratings count versus seniority?
-
-**Caution:** Verify the OPM rule's effective date and details before filming; snippet is thin. Fall back to explainer if not recent news.
-
-<details>
-<summary>Original headline & context</summary>
-
-**Source headline:** [Who Stays in a RIF? How OPM Counts the Points](https://www.fedsmith.com/2026/11/18/rif-how-opm-counts-points/)
-
-**Outlet:** FedSmith
-
-**Full eval:** RIF retention rules touch job security directly, and a rule change that weights performance ratings more heavily raises a real 'am I affected?' question for feds. Possibly workable as a short reaction if the OPM change date and scope can be confirmed, but the full point-counting mechanics may be too procedural for 30-45 seconds, so consider whether it holds up without a chart.
-
-**Snippet:** OPM’s new RIF rules give performance ratings more weight. See how agencies decide who stays, when seniority counts, and how federal employees can appeal.
+**Snippet:** Thinking of switching to a spouse’s coverage? USPS
 
 </details>
 
