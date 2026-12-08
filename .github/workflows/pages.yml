@@ -14,12 +14,14 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Upload and deploy in separate jobs. Same-job deploy-pages often lists
+# artifacts before the upload is visible (actions/deploy-pages#451) and
+# fails with "No artifacts named github-pages". A job boundary waits until
+# the upload is committed. Do not re-run a failed same-job attempt — that
+# can create a second github-pages artifact and fail harder.
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -28,6 +30,13 @@ jobs:
         with:
           path: .
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
