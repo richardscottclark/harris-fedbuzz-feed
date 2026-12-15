@@ -1,109 +1,146 @@
 **Private:** Do not share this page link or the RSS feed URL outside the Harris producer team.
 
-# FedBuzz Producer Brief — 2026-12-08
+# FedBuzz Producer Brief — 2026-12-15
 
-**8 topics** (2 film-first · 6 also consider) + **6 Fed Department Focus** + **5 evergreen** — each block opens with the walkaround line. Skim the list; expand only what you might film.
+**9 topics** (3 film-first · 6 also consider) + **6 Fed Department Focus** + **5 evergreen** — each block opens with the walkaround line. Skim the list; expand only what you might film.
 
 ## Film these
 
 _Stronger short-form fit — start here._
 
-1. [Federal employee: could SSA-style forced reassignment happen to you?](#topic-1)
-2. [Can an Article II firing override your federal civil service protections?](#topic-2)
+1. [Does the new RIF settlement protect your federal job?](#topic-1)
+2. [Feds: shutdown averted, but are you safe past March 19?](#topic-2)
+3. [Feds: shutdown averted until March. Are you safe?](#topic-3)
 
 ## Also consider
 
 _Softer fit — worth a look if the list above is thin or these match your lane._
 
-3. [Are USPS managers doing postal clerk work they shouldn't be?](#topic-3)
-4. [Is OPM's reclassification push about to hit your federal position?](#topic-4)
-5. [Federal employees: what money moves are you missing before 2027?](#topic-5)
-6. [Postal delays could get WA ballots rejected. Will feds take the blame?](#topic-6)
-7. [Retired federal employee thinking of going back? Read this first.](#topic-7)
-8. [Can feds' union contracts really be terminated? A court just said no.](#topic-8)
+4. [Retiring early from USPS? Your FERS supplement stops at 62.](#topic-4)
+5. [Feds: did the layoff lawsuit settlement just change your job security?](#topic-5)
+6. [Could USPS letter carriers end up doing census work?](#topic-6)
+7. [Are federal job protections changing under you?](#topic-7)
+8. [Would a Social Security cut hit your FERS retirement?](#topic-8)
+9. [Feds: can BOP really cancel your union contract?](#topic-9)
 
 ## Fed Department Focus
 
 _News about specific federal agencies, with a clear angle for federal employees. Use these if they are stronger than the week’s main list._
 
-9. [Arbitrator: HHS broke the CBA firing 5,000 probationary feds](#topic-9)
-10. [Arbitrator orders IRS telework back — but your CBA protection may differ](#topic-10)
-11. [Probationary feds: MSPB ruling may not end your appeal fight](#topic-11)
-12. [Arbitrator wins mean nothing if agency appeals — Forest Service risk](#topic-12)
-13. [Your VA telework IS your ADA accommodation — RTO can strip it](#topic-13)
-14. [Federal Circuit ruling could reshape DHS probationary workers' appeal rights](#topic-14)
+10. [Arbitrator: HHS broke the CBA firing 5,000 probationary feds](#topic-10)
+11. [Arbitrator orders IRS telework back — but your CBA protection may differ](#topic-11)
+12. [Probationary feds: MSPB ruling may not end your appeal fight](#topic-12)
+13. [Arbitrator wins mean nothing if agency appeals — Forest Service risk](#topic-13)
+14. [Your VA telework IS your ADA accommodation — RTO can strip it](#topic-14)
+15. [Federal Circuit ruling could reshape DHS probationary workers' appeal rights](#topic-15)
 
 ## Evergreen
 
 _Short money / retirement seeds. Film one if you want a different lane from this week’s news._
 
-15. [Are you leaving free TSP matching on the table?](#topic-15)
-16. [Feds — have you checked your FERS calculator this year?](#topic-16)
-17. [TSP funds explained — which one fits your timeline?](#topic-17)
-18. [TSP rollover options — stay in, roll out, or wait?](#topic-18)
-19. [Federal retirement planning — what should you verify this year?](#topic-19)
+16. [Are you leaving free TSP matching on the table?](#topic-16)
+17. [Feds — have you checked your FERS calculator this year?](#topic-17)
+18. [TSP funds explained — which one fits your timeline?](#topic-18)
+19. [TSP rollover options — stay in, roll out, or wait?](#topic-19)
+20. [Federal retirement planning — what should you verify this year?](#topic-20)
 
 ---
 
-### 1. Federal employee: could SSA-style forced reassignment happen to you?
+### 1. Does the new RIF settlement protect your federal job?
 
-**Consider filming if:** Permanent, forced reassignments hit job security and daily life for SSA employees, and other federal workers may wonder whether their agenc…
+**Consider filming if:** Directly affects federal job security: a settlement restricting future RIFs while preserving most completed ones is a 'does this protect me…
 
-_pass · news · career_security · 3d ago_
+_pass · news · retirement · 0d ago_
 
-[Read source](https://federalnewsnetwork.com/workforce/2026/12/hundreds-of-ssa-employees-facing-permanent-forced-reassignments/)
+[Read source](https://www.fedsmith.com/2026/12/14/federal-unions-gain-rif-protections-drop-challenges/)
 
 **Other opens:**
-- *Stakes / FOMO:* Hundreds of SSA feds face permanent reassignment. Is your job next?
-- *Deadline:* Federal employees: how fast can your agency reassign you?
-- *Myth-bust:* Think federal jobs mean you pick your duty station? Think again.
+- *Stakes / FOMO:* Can feds still get laid off after this union settlement?
+- *Deadline:* Federal unions dropped their lawsuits this week. What changes now?
+- *Myth-bust:* Think the RIF settlement undoes federal layoffs? Not quite.
 
-**Question answered:** Can federal agencies force permanent reassignments, and what does that mean for employees?
+**Question answered:** What does the federal union RIF settlement actually protect, and what stays in place?
 
-**Caution:** Stick to the snippet: SSA says reassignments improve teleservice workloads; don't invent numbers, dates, or legal conclusions.
+**Caution:** Verify settlement date and terms against the source before filming; snippet doesn't say which RIFs are preserved or how future-layoff limits work.
+
+**Audience-language opens (try these):**
+- Federal job security — is your position still as safe as you think?
+- Federal RIFs — what happens to your benefits if your job is cut?
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [Hundreds of SSA employees facing permanent, forced reassignments](https://federalnewsnetwork.com/workforce/2026/12/hundreds-of-ssa-employees-facing-permanent-forced-reassignments/)
+**Source headline:** [Federal Unions Gain RIF Protections, Drop Challenges to Trump Executive Orders](https://www.fedsmith.com/2026/12/14/federal-unions-gain-rif-protections-drop-challenges/)
 
-**Outlet:** Federal News Network
+**Outlet:** FedSmith
 
-**Full eval:** Permanent, forced reassignments hit job security and daily life for SSA employees, and other federal workers may wonder whether their agency could do the same. Possibly good for a walk-and-talk news reaction, but consider whether the snippet gives enough verified detail (dates, locations, appeal rights) to stay factual.
+**Full eval:** Directly affects federal job security: a settlement restricting future RIFs while preserving most completed ones is a 'does this protect me?' story for every fed viewer. Possibly good for walk-and-talk as a news reaction, but consider whether the two-sided outcome (new protections vs. Completed RIFs standing) can be explained in 30-45 seconds without legal detail.
 
-**Snippet:** SSA issued reassignments to improve services and workloads in its teleservice center. But affected employees raise concerns about beneficiaries and morale.
+**Snippet:** A major settlement restricts future federal layoffs, preserves most completed RIFs and ends key legal challenges to Trump's workforce reduction policies.
 
 </details>
 
 ---
 
-### 2. Can an Article II firing override your federal civil service protections?
+### 2. Feds: shutdown averted, but are you safe past March 19?
 
-**Consider filming if:** Direct job-security stakes: career feds who received Article II termination letters need to know whether court rulings preserve their Civil…
+**Consider filming if:** A shutdown averted at the midnight deadline directly affects federal paychecks and furlough risk, and the March 19 date sets up another pos…
 
-_pass · news · retirement · 5d ago_
+_pass · news · career_security · 3d ago_
 
-[Read source](https://www.govexec.com/workforce/2026/12/article-ii-firings-dont-erase-federal-employees-civil-service-protections/417485/)
+[Read source](https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/)
 
 **Other opens:**
-- *Stakes / FOMO:* Got an Article II termination letter? Federal employees, your protections may still apply.
-- *Deadline:* Two new rulings just hit federal employees fired under Article II.
-- *Myth-bust:* Myth: presidential removal power erases federal civil service protections. Courts disagree.
+- *Stakes / FOMO:* Federal paychecks are safe for now, but for how long?
+- *Deadline:* Feds, you have until March 19 before this repeats.
+- *Myth-bust:* Federal employees: the shutdown threat didn't end tonight, it just moved.
 
-**Question answered:** Do Article II firings override federal employees' Civil Service Reform Act protections?
+**Question answered:** Does this stopgap actually protect federal employees, or just delay the next shutdown fight?
 
-**Caution:** Verify ruling dates and scope (Comey, Comans) before filming; don't promise outcomes for individual terminations or imply legal advice.
+**Caution:** Confirm Trump has actually signed it and the March 19 date before filming; the snippet says only that he indicated he will.
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [Article II firings don't erase federal employees' civil service protections](https://www.govexec.com/workforce/2026/12/article-ii-firings-dont-erase-federal-employees-civil-service-protections/417485/)
+**Source headline:** [Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature](https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/)
 
-**Outlet:** GovExec Workforce
+**Outlet:** Federal News Network
 
-**Full eval:** Direct job-security stakes: career feds who received Article II termination letters need to know whether court rulings preserve their Civil Service Reform Act protections. Possibly good for walk-and-talk as a short news reaction, though the legal nuance (Comey and Comans rulings, Article II vs. CSRA) will need careful plain-language framing.
+**Full eval:** A shutdown averted at the midnight deadline directly affects federal paychecks and furlough risk, and the March 19 date sets up another possible fight. Possibly good for a short news reaction, since the core message (you're funded through March 19, but the debate isn't over) fits 30-45 seconds without charts.
 
-**Snippet:** COMMENTARY | The Comey and Comans rulings challenge the administration's claim that presidential removal power can override the Civil Service Reform Act. An attorney representing fired federal employees explains why the decisions matter to career workers who received similar termination letters.
+**Snippet:** The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19. It will now go to President Donald Trump’s desk. He has indicated he will sign it, saying in a post Friday afternoon that he wanted the Senate to “keep focus” on making sure the government stays open. The legislation sets u
+
+</details>
+
+---
+
+### 3. Feds: shutdown averted until March. Are you safe?
+
+**Consider filming if:** A shutdown averted until March speaks to paychecks and furlough risk for federal employees.
+
+_pass · news · career_security · 1d ago_
+
+[Read source](https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/)
+
+**Other opens:**
+- *Stakes / FOMO:* Federal employees: will your paycheck survive past March?
+- *Deadline:* Feds, the shutdown clock just reset to March. Ready?
+- *Myth-bust:* Federal shutdown averted? This is only a short-term fix.
+
+**Question answered:** What does the shutdown being averted until March mean for federal employees?
+
+**Caution:** Verify the signing date and stick to the snippet; do not predict a March shutdown or claim details of the bill beyond what's reported.
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [Trump signs bill that keeps the government open until March and averts shutdown](https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/)
+
+**Outlet:** Federal News Network
+
+**Full eval:** A shutdown averted until March speaks to paychecks and furlough risk for federal employees. Possibly good for a short walk-and-talk reaction since it's breaking news with a clear takeaway, but the stakes are mostly 'relief for now' rather than a rule change, so consider whether the March deadline angle gives enough to carry 30-45 seconds.
+
+**Snippet:** Senators had passed the short-term measure Friday night, hours before a midnight deadline.
 
 </details>
 
@@ -111,191 +148,194 @@ _pass · news · retirement · 5d ago_
 
 ## Also consider — detail
 
-### 3. Are USPS managers doing postal clerk work they shouldn't be?
+### 4. Retiring early from USPS? Your FERS supplement stops at 62.
 
-**Consider filming if:** For postal clerks, work-preservation disputes bear on whether clerk-craft duties stay with bargaining-unit jobs or drift to managers.
+**Consider filming if:** Postal workers retiring early on FERS often count on the Special Retirement Supplement, so learning it ends at 62 regardless of Social Secu…
 
-_review · news · federal_workforce · 6d ago_
+_review · news · federal_workforce · 5d ago_
 
-[Read source](https://apwu.org/news/clerk-division-initiates-five-new-national-disputes/)
-
-**Other opens:**
-- *Stakes / FOMO:* Is USPS moving postal clerk work to managers? Your job could be affected.
-- *Deadline:* Five new national disputes just hit USPS. What happens next for clerks?
-- *Myth-bust:* Postal clerk work isn't up for grabs. APWU is filing to prove it.
-
-**Question answered:** Why did the APWU Clerk Division file five disputes over USPS clerk work given to managers?
-
-**Caution:** Source is a union post; verify filing date and dispute specifics, and avoid predicting outcomes beyond the snippet.
-
-**Audience-language opens (try these):**
-- USPS retirement benefits — what postal workers need to verify
-
-<details>
-<summary>Original headline & context</summary>
-
-**Source headline:** [Clerk Division Initiates Five New National Disputes](https://apwu.org/news/clerk-division-initiates-five-new-national-disputes/)
-
-**Outlet:** APWU news
-
-**Full eval:** For postal clerks, work-preservation disputes bear on whether clerk-craft duties stay with bargaining-unit jobs or drift to managers. Source is a union release (APWU) with thin detail, so consider whether this could work as a short reaction or needs more verified specifics. Possibly good for a calm news-reaction walk-and-talk if the filing date and dispute details check out.
-
-**Snippet:** The Clerk Division has filed five national disputes alleging USPS assigned clerk-craft work to managers in violation of work-preservation rules. It seeks to restore that work. The post Clerk Division Initiates Five New National Disputes appeared first on American Postal Workers Union .
-
-</details>
-
----
-
-### 4. Is OPM's reclassification push about to hit your federal position?
-
-**Consider filming if:** OPM's Reclassification and Requalification initiative could affect how federal positions are classified, which may touch job security, grad…
-
-_review · news · career_security · 6d ago_
-
-[Read source](https://www.fedweek.com/federal-managers-daily-report/next-steps-announced-on-position-reclassification-initiative/)
+[Read source](https://news.google.com/rss/articles/CBMipgJBVV95cUxQbVczNVY2UTcwc2dCZGh5S3RPY1p1dnBCYlhiaXY2VGRGbEU5bGppZ19fY3FQZzdNTllsWFJXMFFvRzd2aDNlTWtpZUREc053MTJYaHZfQ3NRM192bTJxY2t5OGd5RFkxeWg2S29GRHkybVBUNGlrRU53MkVjMnhVN2puZG1vcndjYUFQN0NDbTZpN0tocVgxeDhUMGEweDU1Umc0T2tNRDVTRG9LV3k2YzJINVoyMGRrckxDa1BXWGFXMkN4MWJHMzh1ZFJQOTNYb2VGUnNlOXhFVzJRZTgxRTF3eVRaQ3JqQzJFRUlqU09kdElkTWgxRF9ZT3B2MlN2ZFplend2ZzFjRlZlM2Z0a0lXcFpYaFVXaWt3ZHpWS1M4YlNEcFE?oc=5)
 
 **Other opens:**
-- *Stakes / FOMO:* Could OPM's reclassification change your federal job's status?
-- *Deadline:* Three new OPM memos just dropped. What should feds do next?
-- *Myth-bust:* Federal reclassification isn't just paperwork. Here's what OPM is actually doing.
+- *Stakes / FOMO:* Postal retiree at 57? Your FERS supplement vanishes at 62.
+- *Deadline:* Federal early retirees: your FERS supplement has an end date.
+- *Myth-bust:* Feds think claiming Social Security keeps the FERS supplement. It doesn't.
 
-**Question answered:** What do OPM's new reclassification memos mean for federal employees' positions?
+**Question answered:** What happens to a federal retiree's FERS supplement at age 62?
 
-**Caution:** Snippet is thin. Read the actual OPM memos and confirm the date before claiming who is affected.
-
-<details>
-<summary>Original headline & context</summary>
-
-**Source headline:** [Trio of Memos Lays Out Next Steps for Position Reclassifications](https://www.fedweek.com/federal-managers-daily-report/next-steps-announced-on-position-reclassification-initiative/)
-
-**Outlet:** FedWeek
-
-**Full eval:** OPM's Reclassification and Requalification initiative could affect how federal positions are classified, which may touch job security, grade, and pay for some employees, so the stakes are plausible. The snippet is thin and the memos are likely procedural, so consider whether this could work as a short reaction or needs more detail from the memos themselves before filming.
-
-**Snippet:** Updated: OPM has issued a trio of memos on the next steps of its Reclassification and Requalification initiative, its “effort ...More The article Trio of Memos Lays Out Next Steps for Position Reclassifications was first published on FEDweek .
-
-</details>
-
----
-
-### 5. Federal employees: what money moves are you missing before 2027?
-
-**Consider filming if:** Feds and retirees do have real money at stake in year-end deadlines like TSP limits and FEHB choices, so the stakes are plausible.
-
-_review · news · retirement · 3d ago_
-
-[Read source](https://www.fedsmith.com/2026/12/04/8-year-end-money-moves-for-federal-employees-and-retirees/)
-
-**Other opens:**
-- *Stakes / FOMO:* Federal employees: are you leaving TSP money on the table this year?
-- *Deadline:* Feds, which late-December deadlines are you about to miss?
-- *Myth-bust:* Think FEHB Open Season is your only federal deadline left?
-
-**Question answered:** Which year-end money deadlines should federal employees and retirees check before 2027?
-
-**Caution:** Snippet mentions FEHB Open Season and TSP limits only; confirm 2026 dates and limits before filming. Avoid covering all eight items.
-
-<details>
-<summary>Original headline & context</summary>
-
-**Source headline:** [8 Year-End Money Moves for Federal Employees and Retirees](https://www.fedsmith.com/2026/12/04/8-year-end-money-moves-for-federal-employees-and-retirees/)
-
-**Outlet:** FedSmith
-
-**Full eval:** Feds and retirees do have real money at stake in year-end deadlines like TSP limits and FEHB choices, so the stakes are plausible. But an eight-item roundup is list-style content that may be too dense for 30-45 seconds. Consider whether it could work as a short by picking one or two items, and verify the date framing before filming.
-
-**Snippet:** Several deadlines for federal employees and retirees fall in late December. Here are eight items to review before 2027, from FEHB Open Season to TSP limits.
-
-</details>
-
----
-
-### 6. Postal delays could get WA ballots rejected. Will feds take the blame?
-
-**Consider filming if:** The story is about postal delivery delays hitting WA voters, not about USPS employees' jobs, pay, or benefits, so livelihood stakes for a f…
-
-_review · news · federal_workforce · 43d ago_
-
-[Read source](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWZKZjVkSUlZdzBTWXN2SlEwZHVkbWJpcXQ2b3QzZ1IxanBXUE9wZzlrektSWU1yZ3ctWGpkNTZhRkN2XzhsLTVYN1VLWVdiOThScGpVY0tYWUhtSE5XT0wtLTBiZVR6SHJaWGZPZzZQU2NOTzJpa004VnUzRE9TN0dkeTdiLVFTbUQyLUs2cy1Pa2EwMER4a0pna3hhLW40OHpibXFzVVUwTDl4WHhJaWFEV19CTzczLXVFLTFHTFAzUXEyZ2ZsWmt2bVNVeWJpNjcydTJ6dw?oc=5)
-
-**Other opens:**
-- *Stakes / FOMO:* USPS delays may sink tens of thousands of WA ballots. Postal workers, ready?
-- *Deadline:* Federal postal delays are putting WA ballots at risk before the deadline.
-- *Myth-bust:* Late ballots aren't always a voter's fault. Federal USPS delays may be.
-
-**Question answered:** What do USPS delays mean for WA ballots, and for postal workers?
-
-**Caution:** Stay on the UW findings; don't blame postal workers or imply fault beyond the source. Verify the publication date first.
-
-**Audience-language opens (try these):**
-- USPS retirement benefits — what postal workers need to verify
-
-<details>
-<summary>Original headline & context</summary>
-
-**Source headline:** [Postal Service delays put tens of thousands of WA ballots at risk of rejection, UW research finds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWZKZjVkSUlZdzBTWXN2SlEwZHVkbWJpcXQ2b3QzZ1IxanBXUE9wZzlrektSWU1yZ3ctWGpkNTZhRkN2XzhsLTVYN1VLWVdiOThScGpVY0tYWUhtSE5XT0wtLTBiZVR6SHJaWGZPZzZQU2NOTzJpa004VnUzRE9TN0dkeTdiLVFTbUQyLUs2cy1Pa2EwMER4a0pna3hhLW40OHpibXFzVVUwTDl4WHhJaWFEV19CTzczLXVFLTFHTFAzUXEyZ2ZsWmt2bVNVeWJpNjcydTJ6dw?oc=5)
-
-**Outlet:** Google News · USPS job feasibility
-
-**Full eval:** The story is about postal delivery delays hitting WA voters, not about USPS employees' jobs, pay, or benefits, so livelihood stakes for a fed viewer are indirect. It could possibly work as a short news reaction for postal workers who'd be asked about the delays, but consider whether the federal-employee angle holds up without inventing stakes the source doesn't state.
-
-**Snippet:** Postal Service delays put tens of thousands of WA ballots at risk of rejection, UW research finds University of Washington
-
-</details>
-
----
-
-### 7. Retired federal employee thinking of going back? Read this first.
-
-**Consider filming if:** Federal retirees weighing a return to work have real money at stake: the FERS annuity, the FERS supplement, FEHB coverage, and TSP contribu…
-
-_review · news · retirement · 0d ago_
-
-[Read source](https://www.fedweek.com/experts-view/retired-then-rehired-how-going-back-to-a-federal-job-affects-your-pension-supplement-fehb-and-tsp/)
-
-**Other opens:**
-- *Stakes / FOMO:* Rehired after federal retirement? Your FERS pension and supplement could change.
-- *Deadline:* Retired fed considering going back? Know the rules before you accept.
-- *Myth-bust:* Think a federal retiree can return without touching FERS or FEHB?
-
-**Question answered:** How does returning to a federal job after retiring affect pension, supplement, FEHB and TSP?
-
-**Caution:** Snippet is truncated and lacks specifics; confirm rules (annuity offset, supplement, FEHB, TSP) against the full article and OPM guidance before filming.
+**Caution:** Confirm the date and SRS eligibility rules (MRA+30, not all early retirements) with OPM before filming; the source snippet is thin.
 
 **Audience-language opens (try these):**
 - What FERS retirement benefits are you actually counting on?
+- USPS retirement benefits — what postal workers need to verify
 
 <details>
 <summary>Original headline & context</summary>
 
-**Source headline:** [Retired, Then Rehired: How Going Back to a Federal Job Affects Your Pension, Supplement, FEHB and TSP](https://www.fedweek.com/experts-view/retired-then-rehired-how-going-back-to-a-federal-job-affects-your-pension-supplement-fehb-and-tsp/)
+**Source headline:** [He Retired From the Postal Service at 57 With a Supplement on Top of His Pension. At 62 the Supplement Stops, Whether or Not He Claims Social Security](https://news.google.com/rss/articles/CBMipgJBVV95cUxQbVczNVY2UTcwc2dCZGh5S3RPY1p1dnBCYlhiaXY2VGRGbEU5bGppZ19fY3FQZzdNTllsWFJXMFFvRzd2aDNlTWtpZUREc053MTJYaHZfQ3NRM192bTJxY2t5OGd5RFkxeWg2S29GRHkybVBUNGlrRU53MkVjMnhVN2puZG1vcndjYUFQN0NDbTZpN0tocVgxeDhUMGEweDU1Umc0T2tNRDVTRG9LV3k2YzJINVoyMGRrckxDa1BXWGFXMkN4MWJHMzh1ZFJQOTNYb2VGUnNlOXhFVzJRZTgxRTF3eVRaQ3JqQzJFRUlqU09kdElkTWgxRF9ZT3B2MlN2ZFplend2ZzFjRlZlM2Z0a0lXcFpYaFVXaWt3ZHpWS1M4YlNEcFE?oc=5)
 
-**Outlet:** FedWeek
+**Outlet:** Google News · USPS workforce
 
-**Full eval:** Federal retirees weighing a return to work have real money at stake: the FERS annuity, the FERS supplement, FEHB coverage, and TSP contributions can all be affected. The snippet suggests an explainer, not breaking news. It's possibly good for a short walk-and-talk if you stick to one or two headline consequences, but consider whether the full pension, supplement, FEHB, and TSP interplay can be covered in 30-45 seconds without charts.
+**Full eval:** Postal workers retiring early on FERS often count on the Special Retirement Supplement, so learning it ends at 62 regardless of Social Security claiming is a real income-cliff surprise. Possibly good for a short explainer, but the snippet is thin and from a general finance outlet; consider verifying SRS rules against OPM before filming and whether it can be told without getting procedural.
 
-**Snippet:** Plenty of federal retirees discover that they are not quite done working. Some miss the mission, some miss the people, ...More The article Retired, Then Rehired: How Going Back to a Federal Job Affects Your Pension, Supplement, FEHB and TSP was first published on FEDweek .
+**Snippet:** He Retired From the Postal Service at 57 With a Supplement on Top of His Pension. At 62 the Supplement Stops, Whether or Not He Claims Social Security 24/7 Wall St.
 
 </details>
 
 ---
 
-### 8. Can feds' union contracts really be terminated? A court just said no.
+### 5. Feds: did the layoff lawsuit settlement just change your job security?
 
-**Consider filming if:** This is a live legal fight over whether federal agencies can terminate union contracts, which touches job protections and workplace rights …
+**Consider filming if:** A settlement over mass federal layoffs and reorganizations carries direct job-security stakes for feds, but the snippet is only a headline …
 
-_review · news · career_security · 7d ago_
+_review · news · federal_workforce · 1d ago_
+
+[Read source](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMmYwQVhhNkQ0ZlcyZ2lCaUFzdElSMERUc3A1bmZaRFZPS0hVQWQwUWZ3T2ZLX2VuaGFrSjNpQ3M2YUhSbm1zdkN6S2J1WEJUcmJQdEVJRzdqRVVBUjl1R2ZtTEtzeW9kRVNLMElXZ21wNDRpMVBUSUNFRnp4RWYyeG9HNEMtbDdsNlJfWFpuZ2k5ZlJkMHNYNFZpcEVxNE50QVFoVEFGVEowd2JCV05NOGNXTzdfQmhZOC1fcFZZZmw4eGRXSTNoQmUyS1F1X0tWWkdCbGtyLWZVam56NjdEN3FjcFB3VFVZ?oc=5)
+
+**Other opens:**
+- *Stakes / FOMO:* Federal layoffs lawsuit settled. Does it protect your job?
+- *Deadline:* Feds: what does this layoff settlement mean for the next reorganization?
+- *Myth-bust:* A settlement doesn't mean federal layoffs are over. Here's why.
+
+**Question answered:** What does the layoff settlement actually mean for federal employees?
+
+**Caution:** Confirm settlement terms, date, and affected agencies before filming; the snippet gives none. Don't promise protections it doesn't state.
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [Federal Government Agrees to Settlement After Legal Challenge to Mass Federal Worker Layoffs and Agency Reorganizations](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMmYwQVhhNkQ0ZlcyZ2lCaUFzdElSMERUc3A1bmZaRFZPS0hVQWQwUWZ3T2ZLX2VuaGFrSjNpQ3M2YUhSbm1zdkN6S2J1WEJUcmJQdEVJRzdqRVVBUjl1R2ZtTEtzeW9kRVNLMElXZ21wNDRpMVBUSUNFRnp4RWYyeG9HNEMtbDdsNlJfWFpuZ2k5ZlJkMHNYNFZpcEVxNE50QVFoVEFGVEowd2JCV05NOGNXTzdfQmhZOC1fcFZZZmw4eGRXSTNoQmUyS1F1X0tWWkdCbGtyLWZVam56NjdEN3FjcFB3VFVZ?oc=5)
+
+**Outlet:** Google News · union workforce (AFGE NTEU NALC APWU)
+
+**Full eval:** A settlement over mass federal layoffs and reorganizations carries direct job-security stakes for feds, but the snippet is only a headline with no terms, dates, or covered agencies. Possibly good for a short news reaction if the settlement details and timing check out; if they don't, consider whether this could work as a brief explainer instead.
+
+**Snippet:** Federal Government Agrees to Settlement After Legal Challenge to Mass Federal Worker Layoffs and Agency Reorganizations AFGE
+
+</details>
+
+---
+
+### 6. Could USPS letter carriers end up doing census work?
+
+**Consider filming if:** Postal workers are federal employees, so a GAO finding that using letter carriers for census work needs more testing touches their job duti…
+
+_review · news · federal_workforce · 4d ago_
+
+[Read source](https://www.fedweek.com/federal-managers-daily-report/potential-use-of-letter-carriers-to-aid-census-needs-more-testing-says-gao/)
+
+**Other opens:**
+- *Stakes / FOMO:* Federal letter carriers might add census work to their routes?
+- *Deadline:* GAO says USPS carrier census plan isn't ready yet. Why?
+- *Myth-bust:* USPS carriers doing census work isn't a done deal. Here's why.
+
+**Question answered:** What did GAO say about using USPS letter carriers to help with the census?
+
+**Caution:** Snippet is truncated. Confirm the GAO report date and findings before filming, and don't imply carriers are already assigned census duties.
+
+**Audience-language opens (try these):**
+- USPS retirement benefits — what postal workers need to verify
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [Potential Use of Letter Carriers to Aid Census Needs More Testing, Says GAO](https://www.fedweek.com/federal-managers-daily-report/potential-use-of-letter-carriers-to-aid-census-needs-more-testing-says-gao/)
+
+**Outlet:** FedWeek
+
+**Full eval:** Postal workers are federal employees, so a GAO finding that using letter carriers for census work needs more testing touches their job duties, but the snippet only says a pilot needs more testing, not that carriers are being assigned census work or paid differently. Possibly good for a short news reaction if you can confirm the GAO report date and add a concrete detail beyond the snippet; as written, it may be too thin to carry 30-45 seconds.
+
+**Snippet:** A pilot project conducted this year to test the use of USPS letter carriers to aid in conducting the decennial ...More The article Potential Use of Letter Carriers to Aid Census Needs More Testing, Says GAO was first published on FEDweek .
+
+</details>
+
+---
+
+### 7. Are federal job protections changing under you?
+
+**Consider filming if:** Federal employees have direct stakes if promotion rules, performance ratings, and job protections are changing, and the shrinking workforce…
+
+_review · news · career_security · 4d ago_
+
+[Read source](https://www.fedsmith.com/2026/12/11/federal-workforce-shrinking-civil-service-rules-changing/)
+
+**Other opens:**
+- *Stakes / FOMO:* Could new civil service rules cost federal employees their protections?
+- *Deadline:* Federal promotion and rating rules are shifting. Are you ready?
+- *Myth-bust:* Federal job cuts aren't the biggest change. What is?
+
+**Question answered:** How might changes to promotions, ratings, and protections affect federal employees' job security?
+
+**Caution:** Snippet names no specific rule or date; verify details and timing before filming, and avoid implying who is affected.
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [The Federal Workforce Is Shrinking—Civil Service Rules Are Changing](https://www.fedsmith.com/2026/12/11/federal-workforce-shrinking-civil-service-rules-changing/)
+
+**Outlet:** FedSmith
+
+**Full eval:** Federal employees have direct stakes if promotion rules, performance ratings, and job protections are changing, and the shrinking workforce adds context. The snippet is broad and gives no specific rule, effective date, or affected group, so it's possibly good as a walk-and-talk only if one concrete change can be pinned down; consider whether it could work as a short reaction or needs to stay a looser explainer.
+
+**Snippet:** Federal employment has declined sharply, but sweeping changes to promotions, performance ratings and job protections may have a more lasting impact.
+
+</details>
+
+---
+
+### 8. Would a Social Security cut hit your FERS retirement?
+
+**Consider filming if:** A Social Security cut carries real retirement stakes for FERS households (SS supplement and the SS portion of a blended income), CSRS-offse…
+
+_review · news · retirement · 5d ago_
+
+[Read source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlFKN1ZlU0ViU09CUUZ1amc4dVdVMk1UOHMzOERhVzZHdXl6eDJISnY5WmdtUHAtbmxyV1VLU3dtdnllMERiLW4zRk5FeXF4VTVfM3BBdmZpeFVVMmxLNldyUTlJU3h6c1VJNzBTUTBmX1BxZ1h3NzRFNjhWTXhKYVJkdk5tQkE?oc=5)
+
+**Other opens:**
+- *Stakes / FOMO:* A Social Security cut could shrink your FERS retirement income.
+- *Deadline:* Is a Social Security cut coming for FERS retirees soon?
+- *Myth-bust:* Federal retirees: a Social Security cut won't touch CSRS, right?
+
+**Question answered:** How would a Social Security cut affect FERS, CSRS, and federal survivor households?
+
+**Caution:** Snippet doesn't confirm the cut is enacted or proposed; verify date and status before filming. Don't state specific dollar impacts.
+
+**Audience-language opens (try these):**
+- FERS vs CSRS — which system are you under, and why it matters now
+- Still on CSRS? Here's what feds miss about retirement rules
+- Does your partner qualify for your FERS survivor annuity?
+
+<details>
+<summary>Original headline & context</summary>
+
+**Source headline:** [How a Social Security Cut Would Hit FERS, CSRS and Survivor Households](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlFKN1ZlU0ViU09CUUZ1amc4dVdVMk1UOHMzOERhVzZHdXl6eDJISnY5WmdtUHAtbmxyV1VLU3dtdnllMERiLW4zRk5FeXF4VTVfM3BBdmZpeFVVMmxLNldyUTlJU3h6c1VJNzBTUTBmX1BxZ1h3NzRFNjhWTXhKYVJkdk5tQkE?oc=5)
+
+**Outlet:** Google News · federal retirement
+
+**Full eval:** A Social Security cut carries real retirement stakes for FERS households (SS supplement and the SS portion of a blended income), CSRS-offset retirees, and survivors, so a fed viewer has a plausible 'am I affected?' reason to stop. Possibly good for a short walk-and-talk reaction if the cut is a live, dated proposal, but consider whether the FERS/CSRS/survivor breakdown can be kept conversational without becoming an explainer that needs charts.
+
+**Snippet:** How a Social Security Cut Would Hit FERS, CSRS and Survivor Households MyFederalRetirement
+
+</details>
+
+---
+
+### 9. Feds: can BOP really cancel your union contract?
+
+**Consider filming if:** Federal union contracts at the Bureau of Prisons are caught in a live court fight, which touches job protections and bargaining rights for …
+
+_review · news · career_security · 14d ago_
 
 [Read source](https://www.govexec.com/workforce/2026/11/bureau-prisons-appeals-rulings-blocking-termination-union-contracts/417470/)
 
 **Other opens:**
-- *Stakes / FOMO:* Is your federal union contract safe? Bureau of Prisons is appealing.
-- *Deadline:* Feds: a judge just refused a Black Friday deadline in union fight.
-- *Myth-bust:* Federal union contracts aren't gone yet. Here's what the courts did.
+- *Stakes / FOMO:* Federal employees: is your union contract about to vanish?
+- *Deadline:* Feds, a judge just refused to rush this union ruling.
+- *Myth-bust:* Federal union contract blocked? The fight isn't over.
 
-**Question answered:** Can the Bureau of Prisons terminate federal union contracts while courts block it?
+**Question answered:** What does the BOP appeal mean for federal union contract protections?
 
-**Caution:** Verify the judge's ruling and dates against the source; don't imply the appeal outcome or the case's reach beyond BOP.
+**Caution:** Verify the judge's ruling date and current case status before filming; the snippet doesn't say who the ruling favors beyond the deadline.
 
 <details>
 <summary>Original headline & context</summary>
@@ -304,7 +344,7 @@ _review · news · career_security · 7d ago_
 
 **Outlet:** GovExec Workforce
 
-**Full eval:** This is a live legal fight over whether federal agencies can terminate union contracts, which touches job protections and workplace rights for federal employees, especially BOP staff. Possibly good for a short reaction if the framing stays tight on what the appeal means rather than procedural details. Consider whether the Black Friday deadline detail and stay request add stakes or just legal noise, and confirm the dates before filming as a news reaction.
+**Full eval:** Federal union contracts at the Bureau of Prisons are caught in a live court fight, which touches job protections and bargaining rights for BOP staff and could signal what happens at other agencies. Possibly good for a short news reaction, but consider whether the legal back-and-forth (appeal, stay request, rejected deadline) can be kept simple enough for 30-45 seconds without sounding procedural.
 
 **Snippet:** A federal judge rejected a proposed Black Friday deadline to respond to the Trump administration’s request to put prior decisions in the case on hold.
 
@@ -316,7 +356,7 @@ _review · news · career_security · 7d ago_
 
 _From the latest federal-department news scan (2026-08-03)._
 
-### 9. Arbitrator: HHS broke the CBA firing 5,000 probationary feds
+### 10. Arbitrator: HHS broke the CBA firing 5,000 probationary feds
 
 _Fed Department Focus — agency-specific angle._
 
@@ -334,7 +374,7 @@ _Fed Department Focus — agency-specific angle._
 
 ---
 
-### 10. Arbitrator orders IRS telework back — but your CBA protection may differ
+### 11. Arbitrator orders IRS telework back — but your CBA protection may differ
 
 _Fed Department Focus — agency-specific angle._
 
@@ -352,7 +392,7 @@ _Fed Department Focus — agency-specific angle._
 
 ---
 
-### 11. Probationary feds: MSPB ruling may not end your appeal fight
+### 12. Probationary feds: MSPB ruling may not end your appeal fight
 
 _Fed Department Focus — agency-specific angle._
 
@@ -370,7 +410,7 @@ _Fed Department Focus — agency-specific angle._
 
 ---
 
-### 12. Arbitrator wins mean nothing if agency appeals — Forest Service risk
+### 13. Arbitrator wins mean nothing if agency appeals — Forest Service risk
 
 _Fed Department Focus — agency-specific angle._
 
@@ -388,7 +428,7 @@ _Fed Department Focus — agency-specific angle._
 
 ---
 
-### 13. Your VA telework IS your ADA accommodation — RTO can strip it
+### 14. Your VA telework IS your ADA accommodation — RTO can strip it
 
 _Fed Department Focus — agency-specific angle._
 
@@ -406,7 +446,7 @@ _Fed Department Focus — agency-specific angle._
 
 ---
 
-### 14. Federal Circuit ruling could reshape DHS probationary workers' appeal rights
+### 15. Federal Circuit ruling could reshape DHS probationary workers' appeal rights
 
 _Fed Department Focus — agency-specific angle._
 
@@ -428,7 +468,7 @@ _Fed Department Focus — agency-specific angle._
 
 _Money / retirement seeds — not breaking news._
 
-### 15. Are you leaving free TSP matching on the table?
+### 16. Are you leaving free TSP matching on the table?
 
 _Evergreen — money / retirement demand seed, not breaking news._
 
@@ -440,7 +480,7 @@ _Evergreen — money / retirement demand seed, not breaking news._
 
 ---
 
-### 16. Feds — have you checked your FERS calculator this year?
+### 17. Feds — have you checked your FERS calculator this year?
 
 _Evergreen — money / retirement demand seed, not breaking news._
 
@@ -452,7 +492,7 @@ _Evergreen — money / retirement demand seed, not breaking news._
 
 ---
 
-### 17. TSP funds explained — which one fits your timeline?
+### 18. TSP funds explained — which one fits your timeline?
 
 _Evergreen — money / retirement demand seed, not breaking news._
 
@@ -464,7 +504,7 @@ _Evergreen — money / retirement demand seed, not breaking news._
 
 ---
 
-### 18. TSP rollover options — stay in, roll out, or wait?
+### 19. TSP rollover options — stay in, roll out, or wait?
 
 _Evergreen — money / retirement demand seed, not breaking news._
 
@@ -476,7 +516,7 @@ _Evergreen — money / retirement demand seed, not breaking news._
 
 ---
 
-### 19. Federal retirement planning — what should you verify this year?
+### 20. Federal retirement planning — what should you verify this year?
 
 _Evergreen — money / retirement demand seed, not breaking news._
 
